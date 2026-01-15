@@ -73,3 +73,6 @@ crashlytics-build.properties
 # Temporary auto-generated Android Assets
 /[Aa]ssets/[Ss]treamingAssets/aa.meta
 /[Aa]ssets/[Ss]treamingAssets/aa/*
+/COMP395_W2026_XX_Simulation/Library
+COMP395_W2026_XX_Simulation/.vsconfig
+/COMP395_W2026_XX_Simulation/UserSettings
